@@ -1,0 +1,41 @@
+/* plugin for tailwindcss
+@import "tailwindcss"; */
+
+/*plugin for tailwindcss*/
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Set explicit light background color to match Tailwind's bg-gray-50 */
+  background-color: #f9fafb;
+}
+
+/* 2. Dark Mode Styling for the whole viewport */
+.dark body {
+  /* Set explicit dark background color to match Tailwind's dark:bg-slate-900 */
+  background-color: #0f172a !important; 
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
